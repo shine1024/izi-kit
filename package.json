@@ -1,0 +1,12 @@
+{
+  "name": "izi-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal AI development environment bootstrap kit",
+  "bin": {"izi":"bin/izi"},
+  "engines": {"node":">=22.18.0"},
+  "scripts":{"test":"node --test test/*.test.ts","check":"node bin/izi --help"},
+  "files":["bin","src","docs","README.md"],
+  "license":"UNLICENSED"
+}

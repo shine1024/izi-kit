@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "project": "UniCARE",
+  "ai": {"claude": true, "codex": true},
+  "redmine": {
+    "enabled": true,
+    "profile": "company",
+    "project_id": "unicare",
+    "create_fields": {
+      "tracker_id": 2,
+      "priority_id": 4,
+      "custom_fields": [{"id": 15, "value": "{{department}}"}]
+    },
+    "update_fields": {},
+    "required_variables": ["subject", "background", "requirements", "acceptance_criteria", "department"],
+    "subject_template": "[{{project}}] {{subject}}",
+    "create_template": "issue-create.md",
+    "update_template": "issue-update.md"
+  },
+  "slack": {"enabled": true, "profile": "company", "channel_id": "C_REPLACE_ME", "events": ["response_finished", "approval_requested"], "template": "slack.md"},
+  "git": {"enabled": true, "append_issue_ref": true, "reference_format": "refs #{issue_id}"}
+}
