@@ -2,7 +2,7 @@
 
 ## 자동 검증
 
-Node 24.x 및 Git 환경에서 npm test 실행. 자동 테스트 9건 통과.
+Node 24.x 및 Git 환경에서 npm test 실행. 자동 테스트 9건 통과. 2026-12-14 macOS 26.6.1, Node 25.9.0에서도 테스트 임시 경로 수정(IZI-009) 후 9건 통과.
 
 - 로컬 설치/update/remove, 중복 hook 제거, 기존 설정 및 템플릿 보존
 - Git 추적 AI 설정 및 기존 commit-msg hook 보호

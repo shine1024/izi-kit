@@ -12,7 +12,7 @@ import {context,readJson,writeJson,readState,git,profileFile,configPath} from '.
 import type {Settings} from '../src/types.ts';
 const bin=fileURLToPath(new URL('../bin/izi',import.meta.url));
 function fixture(t:any){
-  const base=fs.mkdtempSync(path.join(os.tmpdir(),'izi-test-'));
+  const base=fs.mkdtempSync(path.join(fs.realpathSync(os.tmpdir()),'izi-test-'));
   const root=path.join(base,'project with spaces');fs.mkdirSync(root);
   const old=process.env.IZI_HOME;process.env.IZI_HOME=path.join(base,'home');
   t.after(()=>{if(old===undefined)delete process.env.IZI_HOME;else process.env.IZI_HOME=old;fs.rmSync(base,{recursive:true,force:true});});
